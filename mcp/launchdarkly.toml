@@ -1,0 +1,6 @@
+name = "LaunchDarkly"
+description = "LaunchDarkly's official remote MCP server — inspect and manage feature flags, environments, targeting rules, and rollouts."
+
+[transport]
+kind = "http"
+url = "https://mcp.launchdarkly.com/mcp"
