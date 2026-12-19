@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives LaunchDarkly webhook deliveries, verifies X-LD-Signature (HMAC-SHA256), emits launchdarkly.<kind>.<action> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "launchdarkly-webhook.ts"
+
+[extra]
+webhook_secret_env = "LAUNCHDARKLY_WEBHOOK_SECRET"
+agent = ""
+events = "flag.updated,flag.created,flag.deleted"
+emit_events = "true"
